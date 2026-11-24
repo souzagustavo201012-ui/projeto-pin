@@ -1,0 +1,39 @@
+*{box-sizing:border-box} :root{--night:#08091b;--violet:#9a7cff;--ice:#d9d6ff;--gold:#f4d8a4}
+html,body{margin:0;min-height:100%;background:var(--night);color:#f8f5ff;font-family:Manrope,Arial,sans-serif}
+body{overflow-x:hidden;background:radial-gradient(ellipse at 50% 35%,#20194b 0%,#0b0b24 48%,#050611 100%);min-height:100svh}
+.stars{position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(1px 1px at 8% 18%,#fff 98%,transparent),radial-gradient(2px 2px at 78% 23%,#c8baff 98%,transparent),radial-gradient(1px 1px at 32% 74%,#fff 98%,transparent),radial-gradient(1px 1px at 88% 80%,#fff 98%,transparent),radial-gradient(2px 2px at 55% 10%,#bca8ff 98%,transparent);background-size:230px 230px;animation:drift 30s linear infinite}
+.glow{position:fixed;width:55vw;height:55vw;max-width:500px;max-height:500px;border-radius:50%;filter:blur(90px);opacity:.17;pointer-events:none}.glow-a{background:#734aff;top:-25%;left:-20%}.glow-b{background:#1d8cb8;bottom:-30%;right:-20%}
+main{position:relative;z-index:1;min-height:100svh;display:grid;place-items:center;padding:30px 18px 78px}
+.scene{display:none;width:min(100%,720px);min-height:75svh;text-align:center;align-items:center;justify-content:center;flex-direction:column;animation:appear .9s ease both}.scene.active{display:flex}
+.eyebrow{font-size:10px;letter-spacing:.28em;color:#b9adf6;font-weight:700;margin-bottom:24px}
+h1,h2,.letter-card h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.04;margin:0}
+h1{font-size:clamp(35px,8vw,62px)}h1 em,h2 em{color:#c6b4ff;font-style:italic}
+.sub{max-width:440px;color:#c9c5dd;font-size:14px;line-height:1.8;margin:20px auto 30px}
+.primary{border:1px solid rgba(221,211,255,.55);border-radius:99px;padding:14px 23px;background:linear-gradient(120deg,rgba(132,99,226,.35),rgba(78,116,177,.2));color:#fff;font:600 12px Manrope;letter-spacing:.04em;box-shadow:0 0 30px #8c6cff2b;cursor:pointer;transition:.25s}
+.primary:active,.round:active{transform:scale(.96)}.primary span{margin-left:12px;color:#e4d7ff}
+.hint,.tiny{font-size:9px;letter-spacing:.2em;color:#8f8aa9;margin-top:22px}
+.orbit{width:145px;height:145px;border:1px solid #9e85ff66;border-radius:50%;display:grid;place-items:center;margin:10px 0 34px;position:relative;box-shadow:0 0 55px #8a68ff35,inset 0 0 35px #8a68ff22;animation:pulse 4s infinite}
+.orbit span{font-size:48px;color:#e9ddff;text-shadow:0 0 25px #c1aaff}.orbit i{position:absolute;inset:-13px;border:1px dashed #b5a1ff66;border-radius:50%;animation:spin 22s linear infinite}
+.portal{width:170px;height:235px;border-radius:50%;border:2px solid #c5a9ff;box-shadow:0 0 24px #9770ff,0 0 80px #6d48ff77,inset 0 0 45px #8e6aff77;display:grid;place-items:center;margin:0 auto 32px;transform:perspective(500px) rotateY(-12deg);animation:portal 3s ease-in-out infinite}
+.portal-core{width:78%;height:88%;border-radius:50%;background:radial-gradient(ellipse,#c7b5ff55,#4c2b9b33 55%,transparent 75%);filter:blur(4px)}
+#call h2{font-size:clamp(72px,20vw,130px);letter-spacing:.18em;text-shadow:0 0 35px #9a7cff}
+.section-title{font-size:clamp(36px,8vw,54px);margin-bottom:22px}
+.album{width:min(100%,600px)}.media-stage{width:min(100%,430px);min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.media-frame{width:100%;height:min(55svh,480px);min-height:260px;border:1px solid #c5b5ff88;border-radius:18px;padding:7px;background:linear-gradient(140deg,#a58aff33,#ffffff08);box-shadow:0 12px 60px #6d4bc644;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.media-frame img,.media-frame video{width:100%;height:100%;object-fit:contain;border-radius:12px;background:#05050d}
+.media-caption{font-family:"Cormorant Garamond",serif;font-size:20px;color:#e3d8ff;margin-top:12px;min-height:25px}
+.album-controls{display:flex;align-items:center;gap:22px;margin-top:12px;color:#bcb3db;font-size:11px;letter-spacing:.18em}
+.round{width:35px;height:35px;border-radius:50%;border:1px solid #b6a1ff88;background:#ffffff0b;color:white;font-size:25px;cursor:pointer}
+.progress{height:2px;background:#ffffff22;width:min(100%,330px);margin:15px auto}.progress span{height:100%;display:block;width:10%;background:#c3aaff;transition:width .3s}
+.tiny{letter-spacing:.08em;margin:0 0 18px}
+.party{overflow:hidden}.fireworks{font-size:40px;letter-spacing:.3em;color:#e9d5ff;text-shadow:0 0 25px #b28bff;margin-bottom:35px;animation:pulse 1.5s infinite}
+.birthday{font-size:clamp(54px,13vw,100px);letter-spacing:.025em;text-shadow:0 0 35px #a27aff99}.birthday em{color:#f4d8a4}
+.confetti{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle,#f4d8a4 2px,transparent 3px),radial-gradient(circle,#bba5ff 2px,transparent 3px),radial-gradient(circle,#8dd8ff 2px,transparent 3px);background-size:73px 91px,103px 117px,131px 79px;opacity:.3;animation:drift 12s linear infinite}
+.letter{justify-content:flex-start}.letter-card{width:min(100%,560px);padding:30px 25px;border:1px solid #c8b3ff66;border-radius:20px;background:linear-gradient(145deg,#17152eeb,#101326f2);box-shadow:0 15px 60px #0008;text-align:left}
+.letter-star{text-align:center;color:#f1d7a3;font-size:27px;margin-bottom:10px}.letter-card h2{text-align:center;font-size:38px;margin-bottom:20px;color:#e5d9ff}
+.letter-card p{font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;line-height:1.43;color:#e3dfef;margin:0 0 13px}.letter-card .wish{text-align:center;color:#f1d7a3;font-size:22px;margin-top:18px}
+.signature{text-align:right;color:#c5bbdf;font-family:"Cormorant Garamond",serif;font-size:19px;margin-top:20px}.signature strong{font-size:27px;color:#fff}
+.text-button{border:0;background:transparent;color:#c9baff;margin-top:22px;font:12px Manrope;cursor:pointer}
+.sound-toggle{position:fixed;z-index:5;right:14px;bottom:14px;border:1px solid #b8a4ff55;background:#11102bc9;color:#e6dcff;border-radius:30px;padding:9px 13px;font-size:11px;backdrop-filter:blur(12px);cursor:pointer}
+@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}@keyframes pulse{50%{transform:scale(1.04);filter:brightness(1.3)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes portal{50%{transform:perspective(500px) rotateY(12deg) scale(1.04)}}@keyframes drift{to{background-position:230px 460px}}
+@media(max-width:420px){main{padding:24px 14px 70px}.media-stage{min-height:260px}.media-frame{height:48svh;min-height:230px}.letter-card{padding:24px 19px}.letter-card p{font-size:18px}}
