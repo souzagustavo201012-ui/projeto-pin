@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="stars" aria-hidden="true"></div>
+<canvas id="sky" aria-hidden="true"></canvas>
 <div class="glow glow-a"></div><div class="glow glow-b"></div>
 <main>
   <section class="scene active" id="intro">
@@ -26,8 +26,8 @@
     <div class="portal"><div class="portal-core"></div></div>
     <div class="eyebrow">O UNIVERSO TEM UM RECADO</div>
     <h2>PIN</h2>
-    <p class="sub">Hoje, o universo tem um motivo especial para celebrar.</p>
-    <button class="primary next">Descobrir as lembranças <span>→</span></button>
+    <div class="lines"><p class="sub seq">Hoje, o universo tem um motivo especial para celebrar.</p><p class="sub seq">Algumas pessoas deixam o mundo mais leve só por existirem.</p><p class="sub seq">Vem ver o que foi guardado para você.</p></div>
+    <button class="primary next seq-last">Descobrir as lembranças <span>→</span></button>
   </section>
 
   <section class="scene album" id="album">
@@ -39,12 +39,12 @@
     </div>
     <div class="album-controls">
       <button class="round" id="prev" aria-label="Anterior">‹</button>
-      <span id="counter">01 / 10</span>
+      <button class="round" id="pauseBtn" aria-label="Pausar">❚❚</button><span id="counter">01 / 10</span>
       <button class="round" id="next" aria-label="Próximo">›</button>
     </div>
     <div class="progress"><span id="progress"></span></div>
-    <p class="tiny">Você também pode avançar tocando na seta.</p>
-    <button class="primary" id="toParty">Continuar <span>✧</span></button>
+    <p class="tiny">As lembranças passam sozinhas. Use as setas para voltar ou avançar.</p>
+    <button class="primary" id="toParty">Pular para a festa <span>✧</span></button>
   </section>
 
   <section class="scene party" id="party">
@@ -67,7 +67,7 @@
       <p>Neste novo ciclo, desejo que você seja muito feliz, que conquiste seus sonhos e que a vida lhe reserve muitas coisas boas. Que nunca perca essa sua maneira especial de ser.</p>
       <p>Obrigado por fazer parte de tantas lembranças boas.</p>
       <p class="wish">Feliz aniversário, Pin! ✨</p>
-      <div class="signature">Do seu amigo,<br><strong>Gustavo.</strong></div>
+      <div class="signature" id="sig">Do seu amigo,<br><strong>Gustavo.</strong></div>
     </div>
     <button class="text-button" id="replay">↻ Reviver a experiência</button>
   </section>
